@@ -1,3 +1,4 @@
 x=2
-y=4
+y=6
 print(x*y)
+print(y/x)
